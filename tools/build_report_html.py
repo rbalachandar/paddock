@@ -34,6 +34,11 @@ p,li{margin:.6em 0}
 img{max-width:100%;height:auto;display:block;margin:1.2em auto .3em;border:1px solid #e6e5e1;border-radius:8px}
 img.wide{width:min(1200px,96vw);max-width:none;position:relative;left:50%;transform:translateX(-50%)}
 .caption{font:14.5px/1.5 system-ui,sans-serif;color:#555;margin:.2em 0 1.6em;padding-left:12px;border-left:3px solid #c9c8c2}.caption strong{color:#222}
+@page{size:A4;margin:16mm 15mm}
+@media print{body{max-width:none;margin:0;padding:0;font-size:11pt;line-height:1.5}
+img.wide,img{width:100%;max-width:100%;position:static;left:auto;transform:none;page-break-inside:avoid}
+h1,h2,h3,h4{page-break-after:avoid}table,pre,.caption,blockquote{page-break-inside:avoid}table{font-size:9.5pt}
+.abstract{max-width:none}a{color:#1b1b1b;text-decoration:none}pre{white-space:pre-wrap}}
 em{font-style:italic}
 .abstract{max-width:640px;margin:0 auto;font-size:15px;line-height:1.55}.abstract h2{font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-align:center;border:none;margin-bottom:.6em}
 table{border-collapse:collapse;width:100%;margin:1em 0;font:15px/1.45 system-ui,sans-serif}

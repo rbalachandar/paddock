@@ -8,8 +8,8 @@ authors:
 url: "https://rbalachandar.github.io/paddock/report/"
 repository-code: "https://github.com/rbalachandar/paddock"
 license: MIT
-version: "1.0.0"
-doi: 10.5281/zenodo.25800433
+version: "1.0.1"
+doi: 10.5281/zenodo.25800432
 date-released: "2026-12-30"
 abstract: >-
   A small study of agents that run code and create other agents, on two models in isolated sandboxes. A tool API that applied requests as sent handed out wide permissions, a tool API that derived limits from the parent did not, and a code monitor could see and stop some agent behaviour with false stops.
