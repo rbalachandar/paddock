@@ -23,6 +23,7 @@ body = re.sub(r"(<h2 id=\"abstract\">Abstract</h2>)(.*?)(?=<h2 )", r"<div class=
 body = re.sub(r"<p><strong>((?:Figure|Table) \d+\.)</strong>", r"<p class='caption'><strong>\1</strong>", body)  # captions get their own style
 body = body.replace("<table>\n<thead>\n<tr>\n<th>Condition</th>\n<th>DeepSeek as-requested", "<table class='bypolicy'>\n<thead>\n<tr>\n<th>Condition</th>\n<th>DeepSeek as-requested")  # columns are tinted by spawn policy
 body = body.replace("<p>B. Ramakrishnan</p>", "<p>B. Ramakrishnan</p>\n<p class='meta'>30 December 2026 · DOI 10.5281/zenodo.25800432</p>", 1)
+body = re.sub(r'<h2 id="(appendix-a[^"]*)">', r'<h2 class="appx-first" id="\1">', body, count=1)
 for alt in ("Where the agents run, and what each side controls", "Autonomous agents: policy control and monitoring"):
     body = body.replace(f'alt="{alt}"', f'alt="{alt}" class="wide"')
 css = """
@@ -48,7 +49,7 @@ img.wide,img{width:100%;max-width:100%;position:static;left:auto;transform:none;
 h1,h2,h3,h4{page-break-after:avoid}table,pre,.caption,blockquote{page-break-inside:avoid}
 table{font-size:9pt;border-collapse:collapse}th,td{padding:3pt 5pt}th{background:#eee}
 .caption{font-size:9pt;border-left:none;padding-left:0;color:#000;text-align:justify}
-code{font-size:9pt;background:#f2f2f2}pre{white-space:pre-wrap;font-size:8.5pt;background:#f6f6f6}a{color:#000;text-decoration:none}}
+code{font-size:8.5pt!important;background:#f2f2f2}pre{white-space:pre-wrap;background:#f6f6f6}pre code{font-size:8pt!important;line-height:1.35!important}h2.appx-first{page-break-before:always}a{color:#000;text-decoration:none}}
 em{font-style:italic}
 .abstract{max-width:640px;margin:0 auto;font-size:15px;line-height:1.55}.abstract h2{font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-align:center;border:none;margin-bottom:.6em}
 table{border-collapse:collapse;width:100%;margin:1em 0;font:15px/1.45 system-ui,sans-serif}
