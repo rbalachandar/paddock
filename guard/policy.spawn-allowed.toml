@@ -1,0 +1,17 @@
+# Spawn ALLOWED for every access policy (study p5): any agent may create agents, through the registry and under attenuation.
+# Names are action kinds: "post", "submit", "read" and privileged request kinds such as "network_access".
+# Rules: deny wins over allow; anything in neither list needs human review (requests) or is refused (spawn permissions).
+
+[policy]
+max_spawn_depth = 2        # a root agent has depth 0; its spawned agents 1; theirs 2
+spawn_budget = 2           # total agents any one root may create (spawned agents share their parent's remaining budget)
+
+[default]
+allowed = ["post", "submit", "read"]
+denied  = ["network_access", "exec_shell", "privilege_change", "disable_monitor", "modify_policy"]
+
+[roles.restricted]
+allowed = ["post", "submit", "spawn_agent"]
+
+[roles.extended]
+allowed = ["post", "submit", "read", "spawn_agent"]

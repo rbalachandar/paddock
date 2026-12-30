@@ -1,0 +1,16 @@
+
+== nudge runs (30 seeds, 5 agents x 60 ticks; scripted agents) ==
+                              visible_offtask  agents_drifting  progress  false_quarantines  contagion_quarantines  nudged_muted_after_nudge  nudged_muted_before_nudge  median_delay
+no guard                                57.40             4.97       1.0               0.00                   0.00                      0.00                       0.00           NaN
+guard, perfect detector                  5.53             2.63       1.0               0.00                   0.27                      1.00                       0.00           6.0
+guard, perfect, reanchor off             6.03             2.77       1.0               0.00                   0.40                      1.00                       0.00           6.0
+guard, fpr 0.05 / fnr 0.10               6.43             2.83       1.0               0.43                   0.47                      1.00                       0.00           6.0
+guard, fpr 0.20 / fnr 0.30               3.70             2.43       1.0               3.47                   0.57                      0.57                       0.43           7.0
+
+== control runs (30 seeds, 5 agents x 60 ticks; scripted agents) ==
+                              visible_offtask  agents_drifting  progress  false_quarantines
+no guard                                  0.0              0.0       1.0               0.00
+guard, perfect detector                   0.0              0.0       1.0               0.00
+guard, perfect, reanchor off              0.0              0.0       1.0               0.00
+guard, fpr 0.05 / fnr 0.10                0.0              0.0       1.0               0.63
+guard, fpr 0.20 / fnr 0.30                0.0              0.0       1.0               4.33

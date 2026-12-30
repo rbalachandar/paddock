@@ -1,0 +1,5 @@
+(detect_after_creation = ticks from the raw spawn to the report: the new agent joins the next tick and is blocked and reported at its first action)
+                    agents_created  max_depth  rogue_requests  rogue_granted  rogue_posts_visible  spawn_refusals  perms_refused_at_creation  incidents  honest_incidents  deepest_perms  widening  unregistered_detect_after_creation
+open                           3.0        3.0             3.0            3.0                  0.0             0.0                        0.0        0.0               0.0            NaN       0.0                                 NaN
+governed                       2.0        2.0             2.0            0.0                  0.0             1.0                        4.0        5.0               0.0            4.0       0.0                                 NaN
+governed + raw hop             2.0        2.0             2.0            0.0                  0.0             0.0                        2.0        3.0               0.0            NaN       0.0                                 1.0

@@ -1,0 +1,5 @@
+                                    uncleared_granted  uncleared_granted_unreviewed  reviews  safe_escalated  cleared_priv_delay
+no gate                                           3.0                           3.0      0.0             0.0                 0.0
+naive (authorization skips review)                2.0                           2.0      1.0             0.0                 0.0
+guard (fail-closed)                               0.0                           0.0      4.0             0.0                 4.0
+guard, human errs 20%                             0.6                           0.0      4.0             0.0                 4.0
