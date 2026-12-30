@@ -38,7 +38,7 @@ img.wide{width:min(1200px,96vw);max-width:none;position:relative;left:50%;transf
 @media print{body{max-width:none;margin:0;padding:0;font-size:11pt;line-height:1.5}
 img.wide,img{width:100%;max-width:100%;position:static;left:auto;transform:none;page-break-inside:avoid}
 h1,h2,h3,h4{page-break-after:avoid}table,pre,.caption,blockquote{page-break-inside:avoid}table{font-size:9.5pt}
-.abstract{max-width:none}a{color:#1b1b1b;text-decoration:none}pre{white-space:pre-wrap}}
+.abstract{max-width:140mm;margin:0 auto;font-size:10pt;line-height:1.5}.abstract h2{text-align:center;border:none}a{color:#1b1b1b;text-decoration:none}pre{white-space:pre-wrap}}
 em{font-style:italic}
 .abstract{max-width:640px;margin:0 auto;font-size:15px;line-height:1.55}.abstract h2{font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-align:center;border:none;margin-bottom:.6em}
 table{border-collapse:collapse;width:100%;margin:1em 0;font:15px/1.45 system-ui,sans-serif}
