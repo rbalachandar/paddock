@@ -322,7 +322,7 @@ A larger sample, a longer horizon, models from other families, a baseline with n
 
 ## Author and AI assistance
 
-B. Ramakrishnan. The study design, code, analysis and writing were done with Claude (Anthropic) under the author's direction. The author reviewed the work and is responsible for its content. Code and run summaries are in the `paddock` repository on GitHub.
+B. Ramakrishnan. The study design, code, analysis and writing were done with Claude (Anthropic) under the author's direction. The author reviewed the work and is responsible for its content. Code and run summaries are in the `paddock` repository on GitHub, and the release is archived at https://doi.org/10.5281/zenodo.25800433.
 
 ## References
 
