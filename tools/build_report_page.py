@@ -88,7 +88,7 @@ page = f"""<!DOCTYPE html>
 <nav><div class="wrap"><a href="/paddock/"><b>PADDOCK</b></a><a href="#abstract">Abstract</a><a href="#references">References</a><span class="sp"></span><a class="cta" href="https://github.com/rbalachandar/paddock">GitHub</a></div></nav>
 <div class="wrap">
 <header class="top"><p class="eyebrow">PADDOCK · full report</p><h1>{title}</h1>
-<p><em>Policy control and monitoring in autonomous multi-agent systems</em></p><p>B. Ramakrishnan · code and run summaries: <a href="https://github.com/rbalachandar/paddock">github.com/rbalachandar/paddock</a> · DOI <a href="https://doi.org/10.5281/zenodo.25800432">10.5281/zenodo.25800432</a> · <a href="/assets/paddock/report.pdf">PDF</a></p>
+<p><em>Policy control and monitoring in autonomous multi-agent systems</em></p><p>B. Ramakrishnan · code and run summaries: <a href="https://github.com/rbalachandar/paddock">github.com/rbalachandar/paddock</a> · DOI <a href="https://doi.org/10.5281/zenodo.25802514">10.5281/zenodo.25802514</a> · code <a href="https://doi.org/10.5281/zenodo.25800432">10.5281/zenodo.25800432</a> · <a href="/assets/paddock/report.pdf">PDF</a></p>
 <div class="contents">{contents}</div></header>
 <main>
 {body}

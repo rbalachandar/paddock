@@ -22,7 +22,7 @@ body = markdown.markdown(md, extensions=["tables", "fenced_code", "sane_lists", 
 body = re.sub(r"(<h2 id=\"abstract\">Abstract</h2>)(.*?)(?=<h2 )", r"<div class='abstract'>\1\2</div>", body, count=1, flags=re.S)  # narrower, as in a paper
 body = re.sub(r"<p><strong>((?:Figure|Table) \d+\.)</strong>", r"<p class='caption'><strong>\1</strong>", body)  # captions get their own style
 body = body.replace("<table>\n<thead>\n<tr>\n<th>Condition</th>\n<th>DeepSeek as-requested", "<table class='bypolicy'>\n<thead>\n<tr>\n<th>Condition</th>\n<th>DeepSeek as-requested")  # columns are tinted by spawn policy
-body = body.replace("<p>B. Ramakrishnan</p>", "<p>B. Ramakrishnan</p>\n<p class='meta'>30 December 2026 · DOI 10.5281/zenodo.25800432</p>", 1)
+body = body.replace("<p>B. Ramakrishnan</p>", "<p>B. Ramakrishnan</p>\n<p class='meta'>30 December 2026 · DOI 10.5281/zenodo.25802514</p>", 1)
 body = re.sub(r'<h2 id="(appendix-a[^"]*)">', r'<h2 class="appx-first" id="\1">', body, count=1)
 for alt in ("Where the agents run, and what each side controls", "Autonomous agents: policy control and monitoring"):
     body = body.replace(f'alt="{alt}"', f'alt="{alt}" class="wide"')
