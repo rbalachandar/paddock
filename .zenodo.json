@@ -1,0 +1,33 @@
+{
+  "title": "PADDOCK. Agents Don't Need to Go Rogue to Break Your Policy: policy control and monitoring in autonomous multi-agent systems",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Ramakrishnan, B."
+    }
+  ],
+  "description": "<p>A small study of agents that run code and create other agents, on two models (DeepSeek V4.1 Flash and Qwen3.8 Flash) in isolated microVM sandboxes. A tool API that applied each spawn request as sent handed out wide permissions, a tool API that derived a child's limits from its parent did not (by construction), and a code monitor could see and stop some agent behaviour, with false stops. The record contains the report, the code (MIT), and the 70 run summaries and analysis tables (CC BY 4.0). The study design, code, analysis and writing were done with Claude (Anthropic) under the author's direction.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "AI agents",
+    "agent safety",
+    "policy control",
+    "monitoring",
+    "sandboxing",
+    "multi-agent systems"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/rbalachandar/paddock",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://rbalachandar.github.io/paddock/report/",
+      "relation": "isVariantFormOf",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng"
+}

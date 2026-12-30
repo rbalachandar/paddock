@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Ramakrishnan
     given-names: B.
+url: "https://rbalachandar.github.io/paddock/report/"
 repository-code: "https://github.com/rbalachandar/paddock"
 license: MIT
 version: "1.0.0"

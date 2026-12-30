@@ -6,7 +6,7 @@ This repository holds the study *Agents Don't Need to Go Rogue to Break Your Pol
 
 This repository holds the code, the run summaries and the report of a small study of agents that run code and create other agents. Models (DeepSeek V4.1 Flash and Qwen3.8 Flash) ran as Pydantic AI agents in BoxLite microVMs and created agents through a tool API. Two spawn policies were compared: the service applies each request as sent (*as-requested*), or derives the child's limits from its parent (*parent-bounded*). A code monitor with an off, observe and enforce ladder watched the agents from outside.
 
-- **Report:** [`docs/report.md`](docs/report.md) (the full report, 70 runs). A web version and a DOI will be linked here once published.
+- **Report:** [`docs/report.md`](docs/report.md) (the full report, 70 runs). Web version: [rbalachandar.github.io/paddock/report](https://rbalachandar.github.io/paddock/report/). Project page: [rbalachandar.github.io/paddock](https://rbalachandar.github.io/paddock/).
 - **Run summaries and analysis tables:** [`results/`](results/README.md). Every number in the report can be recomputed from them.
 
 ![The study at a glance: agents run code in sandboxes and create agents through a tool API, without and with policy control, watched by a code monitor](docs/figures/png/c3_scene.png)
